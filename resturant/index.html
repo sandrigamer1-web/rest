@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nova Bistro — Premium fine dining, online ordering, and table reservations. Experience culinary excellence in a modern atmosphere.">
+  <meta name="keywords" content="restaurant, fine dining, online ordering, reservations, gourmet food">
+  <meta name="author" content="Nova Bistro">
+  <meta name="theme-color" content="#0a0a0f">
+  <title>Nova Bistro | Premium Restaurant & Online Ordering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==================== LOADING SCREEN ==================== -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <span class="loader-icon"><i class="fa-solid fa-utensils"></i></span>
+        <h2>Nova Bistro</h2>
+      </div>
+      <div class="loader-bar">
+        <div class="loader-progress"></div>
+      </div>
+      <p class="loader-text">Preparing your experience...</p>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN WEBSITE VIEW ==================== -->
+  <div id="mainSite" class="site-view">
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+      <nav class="navbar container" aria-label="Main navigation">
+        <a href="#home" class="nav-brand">
+          <i class="fa-solid fa-utensils"></i>
+          <span>Nova<span class="accent">Bistro</span></span>
+        </a>
+
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#featured" class="nav-link">Featured</a></li>
+          <li><a href="#team" class="nav-link">Chefs</a></li>
+          <li><a href="#reviews" class="nav-link">Reviews</a></li>
+          <li><a href="#reservation" class="nav-link">Reserve</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="btn-icon cart-trigger" id="cartTrigger" aria-label="Open cart">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="cart-badge" id="cartBadge">0</span>
+          </button>
+          <button class="btn-icon admin-trigger" id="adminTrigger" aria-label="Admin panel">
+            <i class="fa-solid fa-lock"></i>
+          </button>
+          <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <div class="hero-gradient"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+      </div>
+      <div class="container hero-content">
+        <div class="hero-text reveal">
+          <span class="hero-badge"><i class="fa-solid fa-star"></i> Michelin-Inspired Cuisine</span>
+          <h1>Where Every Bite Tells a <span class="accent">Story</span></h1>
+          <p>Experience the art of fine dining with seasonal ingredients, masterful techniques, and an atmosphere designed for unforgettable moments.</p>
+          <div class="hero-btns">
+            <a href="#menu" class="btn btn-primary">Explore Menu</a>
+            <a href="#reservation" class="btn btn-outline">Book a Table</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>15+</strong>
+              <span>Years Excellence</span>
+            </div>
+            <div class="stat-item">
+              <strong>50+</strong>
+              <span>Signature Dishes</span>
+            </div>
+            <div class="stat-item">
+              <strong>4.9</strong>
+              <span>Guest Rating</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-image reveal delay-1">
+          <div class="hero-img-wrapper glass">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Elegant plated gourmet dish at Nova Bistro" loading="eager">
+            <div class="hero-float-card glass">
+              <i class="fa-solid fa-fire"></i>
+              <div>
+                <strong>Chef's Special</strong>
+                <span>Truffle Risotto — $32</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Our Story</span>
+          <h2>Crafted with Passion, Served with Pride</h2>
+          <p>Since 2010, Nova Bistro has been redefining contemporary dining with bold flavors and timeless elegance.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-image reveal">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700&q=80" alt="Nova Bistro restaurant interior" loading="lazy">
+            <div class="about-experience glass">
+              <span class="exp-number">15</span>
+              <span class="exp-text">Years of<br>Culinary Art</span>
+            </div>
+          </div>
+          <div class="about-content reveal delay-1">
+            <h3>A Legacy of Flavor & Innovation</h3>
+            <p>Our kitchen blends traditional techniques with modern creativity. Every dish is a canvas — locally sourced ingredients, seasonal menus, and a team devoted to perfection.</p>
+            <ul class="about-features">
+              <li><i class="fa-solid fa-leaf"></i> Farm-to-Table Ingredients</li>
+              <li><i class="fa-solid fa-wine-glass"></i> Curated Wine Selection</li>
+              <li><i class="fa-solid fa-award"></i> Award-Winning Chefs</li>
+              <li><i class="fa-solid fa-truck"></i> Fast Online Delivery</li>
+            </ul>
+            <a href="#menu" class="btn btn-primary">View Our Menu</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu / Ordering Section -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Order Online</span>
+          <h2>Our Signature Menu</h2>
+          <p>Browse, search, and order your favorites — delivered fresh to your door.</p>
+        </div>
+
+        <!-- Menu Controls: Search & Filters -->
+        <div class="menu-controls reveal">
+          <div class="search-box glass">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="search" id="menuSearch" placeholder="Search dishes..." aria-label="Search menu items">
+          </div>
+          <div class="category-filters" id="categoryFilters" role="tablist" aria-label="Food categories">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Menu Grid -->
+        <div class="menu-grid" id="menuGrid" role="list">
+          <!-- Populated by JS -->
+        </div>
+
+        <p class="menu-empty hidden" id="menuEmpty">No dishes match your search. Try another category or keyword.</p>
+      </div>
+    </section>
+
+    <!-- Featured Dishes -->
+    <section class="section featured" id="featured">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Highlights</span>
+          <h2>Featured Dishes</h2>
+          <p>Handpicked creations loved by our guests and critics alike.</p>
+        </div>
+        <div class="featured-grid" id="featuredGrid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Chef / Team Section -->
+    <section class="section team" id="team">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Meet the Masters</span>
+          <h2>Our Culinary Team</h2>
+          <p>The passionate artists behind every extraordinary plate.</p>
+        </div>
+        <div class="team-grid">
+          <article class="team-card glass reveal">
+            <div class="team-img">
+              <img src="https://images.unsplash.com/photo-1577219491135-25df0621b42a?w=400&q=80" alt="Chef Marcus Laurent" loading="lazy">
+            </div>
+            <div class="team-info">
+              <h3>Marcus Laurent</h3>
+              <span class="team-role">Executive Chef</span>
+              <p>20 years in Michelin kitchens. Specializes in French-Asian fusion.</p>
+              <div class="team-social">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              </div>
+            </div>
+          </article>
+          <article class="team-card glass reveal delay-1">
+            <div class="team-img">
+              <img src="https://images.unsplash.com/photo-1583394293214-28ded15eeaf1?w=400&q=80" alt="Chef Elena Vasquez" loading="lazy">
+            </div>
+            <div class="team-info">
+              <h3>Elena Vasquez</h3>
+              <span class="team-role">Pastry Chef</span>
+              <p>Creates desserts that are edible art. Winner of National Pastry Award.</p>
+              <div class="team-social">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              </div>
+            </div>
+          </article>
+          <article class="team-card glass reveal delay-2">
+            <div class="team-img">
+              <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=400&q=80" alt="Chef James Okonkwo" loading="lazy">
+            </div>
+            <div class="team-info">
+              <h3>James Okonkwo</h3>
+              <span class="team-role">Sous Chef</span>
+              <p>Expert in bold spices and contemporary African-European cuisine.</p>
+              <div class="team-social">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Guest Voices</span>
+          <h2>What Our Guests Say</h2>
+        </div>
+        <div class="reviews-slider" id="reviewsSlider">
+          <div class="reviews-track" id="reviewsTrack">
+            <article class="review-card glass">
+              <div class="review-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p>"An absolutely transcendent dining experience. The wagyu tartare melted in my mouth. Service was impeccable."</p>
+              <div class="review-author">
+                <img src="https://i.pravatar.cc/80?img=12" alt="Sarah Mitchell">
+                <div><strong>Sarah Mitchell</strong><span>Food Critic, NYC</span></div>
+              </div>
+            </article>
+            <article class="review-card glass">
+              <div class="review-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p>"Online ordering was seamless and the food arrived hot. The truffle pasta is now my weekly obsession!"</p>
+              <div class="review-author">
+                <img src="https://i.pravatar.cc/80?img=33" alt="David Chen">
+                <div><strong>David Chen</strong><span>Regular Guest</span></div>
+              </div>
+            </article>
+            <article class="review-card glass">
+              <div class="review-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+              </div>
+              <p>"Perfect ambiance for our anniversary. The wine pairing recommendation was spot on. We'll be back!"</p>
+              <div class="review-author">
+                <img src="https://i.pravatar.cc/80?img=45" alt="Emma & Tom Wilson">
+                <div><strong>Emma & Tom Wilson</strong><span>Anniversary Dinner</span></div>
+              </div>
+            </article>
+          </div>
+          <div class="reviews-nav">
+            <button class="btn-icon" id="reviewPrev" aria-label="Previous review"><i class="fa-solid fa-chevron-left"></i></button>
+            <div class="reviews-dots" id="reviewsDots"></div>
+            <button class="btn-icon" id="reviewNext" aria-label="Next review"><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation Form -->
+    <section class="section reservation" id="reservation">
+      <div class="container">
+        <div class="reservation-wrapper glass reveal">
+          <div class="reservation-info">
+            <span class="section-tag">Reservations</span>
+            <h2>Book Your Table</h2>
+            <p>Reserve your spot for an unforgettable evening. We accommodate special occasions and dietary needs.</p>
+            <ul class="reservation-details">
+              <li><i class="fa-solid fa-clock"></i> Mon–Sun: 11:00 AM – 11:00 PM</li>
+              <li><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</li>
+              <li><i class="fa-solid fa-users"></i> Groups up to 20 guests</li>
+            </ul>
+          </div>
+          <form class="reservation-form" id="reservationForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="resName">Full Name</label>
+                <input type="text" id="resName" name="name" required placeholder="John Doe">
+              </div>
+              <div class="form-group">
+                <label for="resEmail">Email</label>
+                <input type="email" id="resEmail" name="email" required placeholder="john@email.com">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="resPhone">Phone</label>
+                <input type="tel" id="resPhone" name="phone" required placeholder="+1 555 000 0000">
+              </div>
+              <div class="form-group">
+                <label for="resGuests">Guests</label>
+                <select id="resGuests" name="guests" required>
+                  <option value="">Select</option>
+                  <option value="1">1 Guest</option>
+                  <option value="2">2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5 Guests</option>
+                  <option value="6">6+ Guests</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="resDate">Date</label>
+                <input type="date" id="resDate" name="date" required>
+              </div>
+              <div class="form-group">
+                <label for="resTime">Time</label>
+                <input type="time" id="resTime" name="time" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="resNotes">Special Requests</label>
+              <textarea id="resNotes" name="notes" rows="3" placeholder="Allergies, occasion, seating preference..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Confirm Reservation</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get in Touch</span>
+          <h2>Contact Us</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-cards reveal">
+            <div class="contact-card glass">
+              <i class="fa-solid fa-location-dot"></i>
+              <h4>Visit Us</h4>
+              <p>742 Culinary Avenue<br>Manhattan, NY 10001</p>
+            </div>
+            <div class="contact-card glass">
+              <i class="fa-solid fa-envelope"></i>
+              <h4>Email</h4>
+              <p>hello@novabistro.com<br>orders@novabistro.com</p>
+            </div>
+            <div class="contact-card glass">
+              <i class="fa-solid fa-phone"></i>
+              <h4>Call</h4>
+              <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+            </div>
+          </div>
+          <form class="contact-form glass reveal delay-1" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="contactName">Name</label>
+              <input type="text" id="contactName" required placeholder="Your name">
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email</label>
+              <input type="email" id="contactEmail" required placeholder="your@email.com">
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" rows="4" required placeholder="How can we help?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          </form>
+        </div>
+        <div class="map-wrapper reveal">
+          <iframe
+            title="Nova Bistro location map"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9663095343188!2d-74.00425878459418!3d40.74076684379132!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1640000000000!5m2!1sen!2sus"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-brand">
+            <i class="fa-solid fa-utensils"></i>
+            <span>Nova<span class="accent">Bistro</span></span>
+          </a>
+          <p>Premium dining reimagined. Taste the extraordinary every day.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reservation">Reservations</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#menu">Online Ordering</a></li>
+            <li><a href="#reservation">Private Events</a></li>
+            <li><a href="#">Catering</a></li>
+            <li><a href="#">Gift Cards</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Newsletter</h4>
+          <p>Get exclusive offers and menu updates.</p>
+          <form id="newsletterForm" class="newsletter-form">
+            <input type="email" placeholder="Your email" required aria-label="Newsletter email">
+            <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom container">
+        <p>&copy; <span id="currentYear"></span> Nova Bistro. All rights reserved.</p>
+        <p>Designed with passion for culinary excellence.</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ==================== CHECKOUT VIEW ==================== -->
+  <div id="checkoutView" class="checkout-view hidden">
+    <div class="checkout-header container">
+      <button class="btn btn-outline" id="backToShop"><i class="fa-solid fa-arrow-left"></i> Back to Menu</button>
+      <h2>Checkout</h2>
+    </div>
+    <div class="container checkout-grid">
+      <div class="checkout-items glass" id="checkoutItems">
+        <!-- Populated by JS -->
+      </div>
+      <div class="checkout-summary glass">
+        <h3>Order Summary</h3>
+        <div class="summary-row"><span>Subtotal</span><span id="checkoutSubtotal">$0.00</span></div>
+        <div class="summary-row"><span>Delivery</span><span id="checkoutDelivery">$4.99</span></div>
+        <div class="summary-row"><span>Tax (8%)</span><span id="checkoutTax">$0.00</span></div>
+        <div class="summary-row total"><span>Total</span><span id="checkoutTotal">$0.00</span></div>
+        <form id="checkoutForm" class="checkout-form">
+          <div class="form-group">
+            <label for="checkoutName">Full Name</label>
+            <input type="text" id="checkoutName" required>
+          </div>
+          <div class="form-group">
+            <label for="checkoutEmail">Email</label>
+            <input type="email" id="checkoutEmail" required>
+          </div>
+          <div class="form-group">
+            <label for="checkoutPhone">Phone</label>
+            <input type="tel" id="checkoutPhone" required>
+          </div>
+          <div class="form-group">
+            <label for="checkoutAddress">Delivery Address</label>
+            <textarea id="checkoutAddress" rows="2" required></textarea>
+          </div>
+          <div class="form-group">
+            <label for="checkoutPayment">Payment Method</label>
+            <select id="checkoutPayment" required>
+              <option value="card">Credit / Debit Card</option>
+              <option value="cash">Cash on Delivery</option>
+              <option value="paypal">PayPal</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Place Order</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== ORDER CONFIRMATION ==================== -->
+  <div id="orderConfirm" class="order-confirm hidden">
+    <div class="confirm-content glass">
+      <div class="confirm-icon"><i class="fa-solid fa-circle-check"></i></div>
+      <h2>Order Confirmed!</h2>
+      <p>Thank you for your order. We're preparing your delicious meal.</p>
+      <p class="confirm-order-id">Order ID: <strong id="confirmOrderId">#0000</strong></p>
+      <p class="confirm-total">Total: <strong id="confirmTotal">$0.00</strong></p>
+      <button class="btn btn-primary" id="confirmBackHome">Back to Home</button>
+    </div>
+  </div>
+
+  <!-- ==================== SHOPPING CART SIDEBAR ==================== -->
+  <aside class="cart-sidebar" id="cartSidebar" aria-label="Shopping cart">
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-panel glass">
+      <div class="cart-header">
+        <h3><i class="fa-solid fa-bag-shopping"></i> Your Cart</h3>
+        <button class="btn-icon cart-close" id="cartClose" aria-label="Close cart"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="cart-body" id="cartBody">
+        <p class="cart-empty-msg">Your cart is empty</p>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total</span>
+          <strong id="cartTotal">$0.00</strong>
+        </div>
+        <button class="btn btn-primary btn-full" id="checkoutBtn" disabled>Proceed to Checkout</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ==================== ADMIN PANEL ==================== -->
+  <div id="adminPanel" class="admin-panel hidden">
+    <!-- Admin Login -->
+    <div id="adminLogin" class="admin-login">
+      <div class="admin-login-box glass">
+        <div class="admin-login-header">
+          <i class="fa-solid fa-shield-halved"></i>
+          <h2>Admin Access</h2>
+          <p>Enter credentials to manage Nova Bistro</p>
+        </div>
+        <form id="adminLoginForm">
+          <div class="form-group">
+            <label for="adminUser">Username</label>
+            <input type="text" id="adminUser" value="admin" required autocomplete="username">
+          </div>
+          <div class="form-group">
+            <label for="adminPass">Password</label>
+            <input type="password" id="adminPass" placeholder="admin123" required autocomplete="current-password">
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Sign In</button>
+          <button type="button" class="btn btn-outline btn-full" id="adminLoginCancel">Back to Site</button>
+        </form>
+        <p class="admin-hint">Demo: admin / admin123</p>
+      </div>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <div id="adminDashboard" class="admin-dashboard hidden">
+      <aside class="admin-sidebar" id="adminSidebar">
+        <div class="admin-sidebar-header">
+          <i class="fa-solid fa-utensils"></i>
+          <span>Nova Admin</span>
+        </div>
+        <nav class="admin-nav">
+          <button class="admin-nav-item active" data-section="dashboard"><i class="fa-solid fa-chart-pie"></i> Dashboard</button>
+          <button class="admin-nav-item" data-section="products"><i class="fa-solid fa-burger"></i> Products</button>
+          <button class="admin-nav-item" data-section="orders"><i class="fa-solid fa-receipt"></i> Orders</button>
+          <button class="admin-nav-item" data-section="customers"><i class="fa-solid fa-users"></i> Customers</button>
+          <button class="admin-nav-item" data-section="reservations"><i class="fa-solid fa-calendar-check"></i> Reservations</button>
+        </nav>
+        <div class="admin-sidebar-footer">
+          <button class="btn btn-outline btn-full" id="adminLogout"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+          <button class="btn btn-outline btn-full" id="adminBackSite"><i class="fa-solid fa-globe"></i> View Site</button>
+        </div>
+      </aside>
+
+      <main class="admin-main">
+        <header class="admin-topbar">
+          <button class="admin-sidebar-toggle" id="adminSidebarToggle" aria-label="Toggle sidebar">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <h1 id="adminPageTitle">Dashboard</h1>
+          <div class="admin-topbar-user">
+            <i class="fa-solid fa-user-shield"></i>
+            <span>Administrator</span>
+          </div>
+        </header>
+
+        <!-- Dashboard Section -->
+        <section class="admin-section active" id="adminSecDashboard">
+          <div class="stats-grid">
+            <div class="stat-card glass">
+              <div class="stat-icon revenue"><i class="fa-solid fa-dollar-sign"></i></div>
+              <div class="stat-data">
+                <span>Total Revenue</span>
+                <strong id="statRevenue">$0</strong>
+              </div>
+            </div>
+            <div class="stat-card glass">
+              <div class="stat-icon orders"><i class="fa-solid fa-receipt"></i></div>
+              <div class="stat-data">
+                <span>Total Orders</span>
+                <strong id="statOrders">0</strong>
+              </div>
+            </div>
+            <div class="stat-card glass">
+              <div class="stat-icon products"><i class="fa-solid fa-burger"></i></div>
+              <div class="stat-data">
+                <span>Products</span>
+                <strong id="statProducts">0</strong>
+              </div>
+            </div>
+            <div class="stat-card glass">
+              <div class="stat-icon customers"><i class="fa-solid fa-users"></i></div>
+              <div class="stat-data">
+                <span>Customers</span>
+                <strong id="statCustomers">0</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="admin-charts-row">
+            <div class="chart-card glass">
+              <h3>Weekly Revenue</h3>
+              <div class="bar-chart" id="revenueChart">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+            <div class="chart-card glass">
+              <h3>Orders by Category</h3>
+              <div class="donut-chart-wrapper">
+                <div class="donut-chart" id="categoryChart">
+                  <div class="donut-center"><span id="donutTotal">0</span><small>Orders</small></div>
+                </div>
+                <ul class="donut-legend" id="categoryLegend"></ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="chart-card glass recent-orders-card">
+            <h3>Recent Orders</h3>
+            <div class="table-responsive">
+              <table class="admin-table">
+                <thead>
+                  <tr><th>ID</th><th>Customer</th><th>Total</th><th>Status</th><th>Date</th></tr>
+                </thead>
+                <tbody id="recentOrdersBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="admin-section" id="adminSecProducts">
+          <div class="admin-section-header">
+            <h2>Product Management</h2>
+            <button class="btn btn-primary" id="addProductBtn"><i class="fa-solid fa-plus"></i> Add Product</button>
+          </div>
+          <div class="table-responsive glass">
+            <table class="admin-table">
+              <thead>
+                <tr><th>Image</th><th>Name</th><th>Category</th><th>Price</th><th>Featured</th><th>Actions</th></tr>
+              </thead>
+              <tbody id="adminProductsBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Orders Section -->
+        <section class="admin-section" id="adminSecOrders">
+          <div class="admin-section-header">
+            <h2>Orders Management</h2>
+            <select id="orderStatusFilter" class="admin-select">
+              <option value="all">All Status</option>
+              <option value="pending">Pending</option>
+              <option value="preparing">Preparing</option>
+              <option value="delivered">Delivered</option>
+              <option value="cancelled">Cancelled</option>
+            </select>
+          </div>
+          <div class="table-responsive glass">
+            <table class="admin-table">
+              <thead>
+                <tr><th>Order ID</th><th>Customer</th><th>Items</th><th>Total</th><th>Status</th><th>Date</th><th>Actions</th></tr>
+              </thead>
+              <tbody id="adminOrdersBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Customers Section -->
+        <section class="admin-section" id="adminSecCustomers">
+          <div class="admin-section-header">
+            <h2>Customers</h2>
+          </div>
+          <div class="table-responsive glass">
+            <table class="admin-table">
+              <thead>
+                <tr><th>Name</th><th>Email</th><th>Phone</th><th>Orders</th><th>Total Spent</th><th>Joined</th></tr>
+              </thead>
+              <tbody id="adminCustomersBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Reservations Section -->
+        <section class="admin-section" id="adminSecReservations">
+          <div class="admin-section-header">
+            <h2>Reservations</h2>
+          </div>
+          <div class="table-responsive glass">
+            <table class="admin-table">
+              <thead>
+                <tr><th>Name</th><th>Email</th><th>Phone</th><th>Guests</th><th>Date</th><th>Time</th><th>Actions</th></tr>
+              </thead>
+              <tbody id="adminReservationsBody"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Product Modal (Add/Edit) -->
+  <div class="modal" id="productModal">
+    <div class="modal-overlay" id="productModalOverlay"></div>
+    <div class="modal-content glass">
+      <div class="modal-header">
+        <h3 id="productModalTitle">Add Product</h3>
+        <button class="btn-icon" id="productModalClose"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <form id="productForm">
+        <input type="hidden" id="productId">
+        <div class="form-group">
+          <label for="productName">Name</label>
+          <input type="text" id="productName" required>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="productPrice">Price ($)</label>
+            <input type="number" id="productPrice" step="0.01" min="0" required>
+          </div>
+          <div class="form-group">
+            <label for="productCategory">Category</label>
+            <select id="productCategory" required>
+              <option value="starters">Starters</option>
+              <option value="mains">Mains</option>
+              <option value="desserts">Desserts</option>
+              <option value="drinks">Drinks</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="productImage">Image URL</label>
+          <input type="url" id="productImage" required placeholder="https://...">
+        </div>
+        <div class="form-group">
+          <label for="productDesc">Description</label>
+          <textarea id="productDesc" rows="2" required></textarea>
+        </div>
+        <div class="form-group checkbox-group">
+          <label><input type="checkbox" id="productFeatured"> Featured dish</label>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Save Product</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notifications -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
